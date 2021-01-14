@@ -1,4 +1,4 @@
-This graph is directed and weighted and consists of [nodes](https://github.com/Idanturjeman/DWGraph_Py/wiki/Node) and edges.
+This graph is directed and weighted and consists of **[nodes](https://github.com/Idanturjeman/DWGraph_Py/wiki/Node)** and edges.
 
 ## The function methods
 
