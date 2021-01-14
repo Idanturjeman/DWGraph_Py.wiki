@@ -1,4 +1,4 @@
-This part check the performence of [networkx](https://networkx.org/).
+This part check the performence of **[networkx](https://networkx.org/)**.
 
 ## The function methods
 
