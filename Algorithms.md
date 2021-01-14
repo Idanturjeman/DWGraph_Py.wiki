@@ -1,4 +1,4 @@
-The algorithms calculate the **[Directed Weighted Graph](https://github.com/Idanturjeman/ShortedPathOnGraph/wiki/Weighted-Graph)**, and we can used it for our finding shorted path.
+The algorithms calculate the **[Directed Weighted Graph](https://github.com/Idanturjeman/DWGraph_Py/wiki/Graph)**, and we can used it for our finding shorted path.
 
 * ### shortestPathDist(self, id1: int, id2: int)
 Used dijkstra's algo for calculated the shortset path from the source node to the destination ones in the best efficient way. **see [Dijkstra's algorithms](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) for more info.**
