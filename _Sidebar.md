@@ -12,5 +12,5 @@
 * [Algorithms](https://github.com/Idanturjeman/DWGraph_Py/wiki/Algorithms)
 
 **Other**
-* [Comper](https://github.com/Idanturjeman/DWGraph_Py/wiki/Comper)
+* [Comparison](https://github.com/Idanturjeman/DWGraph_Py/wiki/Comper)
 * [Visuale examples](https://github.com/Idanturjeman/DWGraph_Py/wiki/Visual-examples)
